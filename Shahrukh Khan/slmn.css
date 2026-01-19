@@ -1,0 +1,45 @@
+body{
+    background-color: black;
+}
+
+
+.profile{
+
+    width: 150px;
+    height: 150px;
+    background-image: url(image.png);
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+    
+}
+.box{
+    
+    margin-left: 30%;
+display:flex;
+
+}
+.text{
+    color: aliceblue;
+    margin-left: 4%;
+}
+.profile2{
+
+    width: 150px;
+    height: 150px;
+    background-image:url(https://th.bing.com/th/id/OIP.5vb1IqTZcm0s3qWaLUwF9wHaEc?w=288&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3);
+    background-size:cover;
+    background-position:center;
+    border-radius:50%;
+}
+.text2{
+     color: aliceblue;
+    margin-left: 4%;
+
+}
+.box2{ 
+    margin-top: 15px;
+     margin-left: 30%;
+display:flex;
+
+}
