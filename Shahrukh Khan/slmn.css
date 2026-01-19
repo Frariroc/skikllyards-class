@@ -1,45 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
 body{
-    background-color: black;
+    background-color: rgb(33, 32, 32);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
 }
-
-
-.profile{
-
-    width: 150px;
-    height: 150px;
-    background-image: url(image.png);
-    background-size: cover;
-    background-position: center;
+img{
     border-radius: 50%;
+    width: 60px;
+}
+.container{
+
+    width: 650px;
+}
+h2{
+    font-size: 25px;
+    margin-top: 40px;
+    color: white;
+}
+h5{
+    color: rgb(181, 174, 213);
+    margin-bottom: 10px;
+    font-size: 17px;
+}
+p{
+    font-size: 20px;
+    color: white;
+}
+.Shahrukh{
+    display: flex;
+    align-items: center;
+}
+.Salman{
+    display: flex;
+    align-items: center;
     
 }
-.box{
-    
-    margin-left: 30%;
-display:flex;
-
+img{
+    margin: 15px;
 }
-.text{
-    color: aliceblue;
-    margin-left: 4%;
+pre{
+    height: 30vh;
+    width: 2px;
+    background-color: rgb(169, 169, 169);
 }
-.profile2{
-
-    width: 150px;
-    height: 150px;
-    background-image:url(https://th.bing.com/th/id/OIP.5vb1IqTZcm0s3qWaLUwF9wHaEc?w=288&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3);
-    background-size:cover;
-    background-position:center;
-    border-radius:50%;
+#pre{
+    height: 100vh;
+    width: 2px;
+    background-color: rgb(165, 165, 165);
 }
-.text2{
-     color: aliceblue;
-    margin-left: 4%;
-
-}
-.box2{ 
-    margin-top: 15px;
-     margin-left: 30%;
-display:flex;
-
+#line{
+       height: 37vh;
+    width: 2px;
+    background-color: rgb(165, 165, 165);
 }
